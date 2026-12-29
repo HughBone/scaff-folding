@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "folding",
+  "mixins": ["SupportMixin"],
+  "client": ["PulleyMixin"],
+  "injectors": {"defaultRequire": 1}
+}

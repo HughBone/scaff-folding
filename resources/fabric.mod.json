@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "scaff_folding",
+  "version": "1.0.0",
+  "name": "Scaff-folding",
+  "license": "MIT",
+  "mixins": ["folding.mixins.json"],
+  "depends": {"minecraft": "26.4", "java": ">=25", "fabricloader": ">=0.20.1"}
+}
